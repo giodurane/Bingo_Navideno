@@ -1039,8 +1039,9 @@
   }
 
   .qr-modal-box h1 {
-    margin: 0 0 6px 0;
-    padding-inline: 28px;
+    margin-block: 0 6px;
+    margin-inline: 36px;
+    padding-inline: 0;
     font-size: 1.2rem;
     color: var(--brand-green-heading);
   }

@@ -90,8 +90,21 @@
             const raw = localStorage.getItem(STORAGE_KEY);
             if (raw) {
                 const parsed = JSON.parse(raw);
-                if (Array.isArray(parsed) && parsed.length >= CARDS_NEED) {
-                    return parsed.map(item => String(item).trim()).filter(Boolean);
+                if (Array.isArray(parsed)) {
+                    const seen = new Set();
+                    const cleaned = [];
+                    parsed.forEach(item => {
+                        const clean = item == null ? "" : String(item).trim();
+                        if (!clean) return;
+                        const key = clean.toLowerCase();
+                        if (!seen.has(key)) {
+                            seen.add(key);
+                            cleaned.push(clean);
+                        }
+                    });
+                    if (cleaned.length >= CARDS_NEED) {
+                        return cleaned;
+                    }
                 }
             }
         } catch (e) {
