@@ -15,7 +15,7 @@ Aplicación web estática de **Bingo Musical Navideño** en formato clásico esp
 - **Tema claro / oscuro navideño:** selector visual (`Auto`, `Claro`, `Oscuro`) sincronizado con las preferencias del sistema y persistido en `localStorage`, manteniendo contraste accesible y fondo claro garantizado en cartones y códigos QR.
 - **Accesibilidad:** navegación completa por teclado (pestañas, casillas y diálogo modal nativo), foco visible, regiones `aria-live` y respeto por `prefers-reduced-motion` y `forced-colors`.
 - **Playlist de Spotify y QR escaneable:**
-  - Enlace directo a la playlist oficial del evento: [Abrir playlist en Spotify](https://open.spotify.com/playlist/11nQ1ukSMGcMz7pSddt2SG?si=2f9b68ed88e34d3c&pt=26d4f62d995a1413f97bcb8ae071170)
+  - Enlace directo a la playlist oficial del evento: [Abrir playlist en Spotify](https://open.spotify.com/playlist/11nQ1ukSMGcMz7pSddt2SG?si=f42494573d154737)
   - Generador QR 100 % local (`qr.js`, sin dependencias ni APIs externas) visible en pantalla, en diálogo ampliado y opcionalmente impreso en cada cartón y en la hoja de control.
 - **Editor de canciones personalizable:** permite editar el repertorio (mínimo 15 canciones), añadir 12 villancicos extra sugeridos o restaurar la lista original con persistencia local.
 
